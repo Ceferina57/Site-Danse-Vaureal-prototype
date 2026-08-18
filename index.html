@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Manrope:wght@200..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <title>ADC Vauréal</title>
+</head>
+
+<body>
+    <header class="header">
+
+
+       
+        <nav class="header__navigation">
+
+            <a href="#Ecole">L'école</a>
+            <a href="#Planning">Planning</a>
+            <a href="#Tarifs">Tarifs</a>
+            <a href="#Inscription">Inscription</a>
+            <a href="#Professeurs">Professeurs</a>
+            <a href="#Contact">Contact</a>
+
+        </nav>
+
+         <h1 class="header__title">Académie de Danse de Vauréal </h1>
+    </header>
+    <main>
+        <div class="logo-danse">
+            <img src="Images/Logo-Danse.png" alt="Ecole de Danse de L'Académie de Danse de Vauréal">
+        </div>
+        <section>
+            <article id="Ecole">
+                <h2>L'École</h2>
+                <p>Bienvenue à l'Académie de Danse de Vauréal !
+                    Depuis plusieurs années, notre école accueille enfants, adolescents et adultes dans une ambiance
+                    chaleureuse et conviviale.
+                    Notre objectif est de transmettre la passion de la danse tout en permettant à chacun de progresser à
+                    son rythme, quel que soit son niveau.
+                    Nous proposons des cours adaptés à tous, encadrés par des professeurs qualifiés et passionnés.
+                    À travers la pratique de la danse, nos élèves développent leur technique, leur créativité, leur
+                    confiance en eux et le plaisir de s'exprimer par le mouvement.
+                    Que vous souhaitiez découvrir la danse, vous perfectionner ou simplement partager un moment de
+                    plaisir,
+                    l'Académie de Danse de Vauréal vous ouvre ses portes et vous accompagne tout au long de votre
+                    parcours artistique.</p>
+            </article>
+
+            <article id="Planning">
+                <h2>Planning</h2>
+
+                <section class="planning">
+                    <!--Les boutons-->
+                    <div class="planning__buttons">
+                        <button data-day="monday">Lundi</button>
+                        <button data-day="tuesday">Mardi</button>
+                        <button data-day="wednesday">Mercredi</button>
+                        <button data-day="thursday">Jeudi</button>
+                        <button data-day="friday">Vendredi</button>
+                        <button data-day="saturday">Samedi</button>
+                    </div>
+
+
+
+
+
+
+                    <div class="planning__table" id="monday">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaire</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Débutant</td>
+                                    <td>Haut</td>
+                                    <td>17h15-18h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>10/13 ans</td>
+                                    <td>Débutant</td>
+                                    <td>Haut</td>
+                                    <td>18h15-19h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>Ados</td>
+                                    <td>Débutant/Intermédiare</td>
+                                    <td>Haut</td>
+                                    <td>18h15-20h30</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>Adultes</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Haut</td>
+                                    <td>20h30-21h45</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+
+                    </div>
+                    <!--Mardi-->
+                    <div class="planning__table" id="tuesday">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaire</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td class="classique"><a href="#E-Martin">Classique </a></td>
+                                    <td>8/10 ans</td>
+                                    <td>Niveau 2-3</td>
+                                    <td>Bas</td>
+                                    <td>17h30-18h30</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="breakdance"><a href="#J-Williams"> BreakDance </a></td>
+                                    <td>11/16 ans</td>
+                                    <td>Niveau 2</td>
+                                    <td>Haut</td>
+                                    <td>18h-19h15</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"><a href="#E-Martin">Classique </a> </td>
+                                    <td>10/12 ans</td>
+                                    <td>Niveau 4</td>
+                                    <td>Bas</td>
+                                    <td>18h30-19h30</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>Ados</td>
+                                    <td>Débutant</td>
+                                    <td>Haut</td>
+                                    <td>19h15-20h30</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="lyrical"><a href="#L-Dubois">Lyrical</a></td>
+                                    <td>Ados</td>
+                                    <td>Intermédiaire</td>
+                                    <td>Bas</td>
+                                    <td>19h30-20h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="street-jazz"><a href="#S-Benali">Street-Jazz</a></td>
+                                    <td>Adultes</td>
+                                    <td>Intermédiaire/Avancé</td>
+                                    <td>Haut</td>
+                                    <td>20h30-22h</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+                    <!--Mercredi-->
+
+                    <div class="planning__table" id="wednesday">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaire</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>4/6 ans</td>
+                                    <td>Éveil/Initation</td>
+                                    <td>Haut</td>
+                                    <td>9h15-10h15</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Niveau 1</td>
+                                    <td>Haut</td>
+                                    <td>10h15-11h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>9/10 ans</td>
+                                    <td>Niveau 2-3</td>
+                                    <td>Haut</td>
+                                    <td>11h15-12h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="contemporain"> <a href="#C-Laurent">Contemporain </a></td>
+                                    <td>8/10 ans</td>
+                                    <td>Débutant</td>
+                                    <td>Bas</td>
+                                    <td>12h45-13h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="contemporain"> <a href="#C-Laurent">Contemporain </a></td>
+                                    <td>10/13 ans</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Bas</td>
+                                    <td>13h45-14h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="contemporain"> <a href="#C-Laurent">Contemporain </a></td>
+                                    <td>6/7 ans</td>
+                                    <td>Initation</td>
+                                    <td>Bas</td>
+                                    <td>14h45-15h45</td>
+
+                                </tr>
+                                <tr>
+                                    <td class="contemporain"> <a href="#C-Laurent">Contemporain </a></td>
+                                    <td>4/5 ans</td>
+                                    <td>Éveil 1-2</td>
+                                    <td>Bas</td>
+                                    <td>15h45-16h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="contemporain"> <a href="#C-Laurent">Contemporain </a></td>
+                                    <td>Ados</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Bas</td>
+                                    <td>16h45-18h</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="breakdance"><a href="#J-Williams"> BreakDance </a></td>
+                                    <td>10/15 ans</td>
+                                    <td>Niveau 1</td>
+                                    <td>Haut</td>
+                                    <td>14h15-15h15</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>11-13 ans</td>
+                                    <td>Intermédiaire/Avancé</td>
+                                    <td>Haut</td>
+                                    <td>15h15-16h15</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="breakdance"><a href="#J-Williams"> BreakDance </a></td>
+                                    <td>12/17 ans</td>
+                                    <td>Niveau 3</td>
+                                    <td>Haut</td>
+                                    <td>16h15-17h30</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>Ados</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Haut</td>
+                                    <td>17h30-18h45</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <!--Jeudi-->
+                    <div class="planning__table" id="thursday">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaire</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>8-10 ans</td>
+                                    <td>Initation</td>
+                                    <td>Haut</td>
+                                    <td>17h15-18h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>10/13 ans</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Haut</td>
+                                    <td>18h15-19h15</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="lyrical"><a href="#L-Dubois">Lyrical</a></td>
+                                    <td>Adultes</td>
+                                    <td>Intermédiaire/Avancé</td>
+                                    <td>Haut</td>
+                                    <td>19h30-20h45</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"><a href="#L-Dubois">Classique </a></td>
+                                    <td>Adultes</td>
+                                    <td>Intermédiaire/Avancé</td>
+                                    <td>Haut</td>
+                                    <td>20h45-22h15</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Niveau 1-2</td>
+                                    <td>Bas</td>
+                                    <td>17h30-18h30</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>11/13 ans</td>
+                                    <td>Niveau 5</td>
+                                    <td>Bas</td>
+                                    <td>18h30-19h45</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Barre au Sol</a></td>
+                                    <td>Adultes</td>
+                                    <td>Tous niveaux</td>
+                                    <td>Bas</td>
+                                    <td>19h45-20h45</td>
+
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>Adultes</td>
+                                    <td>Débutant/Intermédiaire</td>
+                                    <td>Bas</td>
+                                    <td>20h45-22h00</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!--Vendredi-->
+                    <div class="planning__table" id="friday">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaire</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>4/5 ans</td>
+                                    <td>Eveil</td>
+                                    <td>Bas</td>
+
+
+                                    <td>17h15-18h15</td>
+
+                                </tr>
+
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>6/7 ans</td>
+                                    <td>Initation</td>
+                                    <td>Bas</td>
+                                    <td>18h15-19h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"> <a href="#E-Martin">Classique</a></td>
+                                    <td>Ados</td>
+                                    <td>Intermédiaire</td>
+                                    <td>Bas</td>
+                                    <td>19h15-20h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Niveau 1-2</td>
+                                    <td>Haut</td>
+                                    <td>17h15-18h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Niveau 3</td>
+                                    <td>Haut</td>
+                                    <td>18h15-19h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>Ados</td>
+                                    <td>Classe Select</td>
+                                    <td>Haut</td>
+                                    <td>19h15-20h45</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="hiphop"><a href="#J-Williams"> Hip-Hop </a></td>
+                                    <td>Adultes</td>
+                                    <td>Intermédiaire/Avancé</td>
+                                    <td>Haut</td>
+                                    <td>20h45-22h15</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!--Samedi -->
+
+
+
+                    <div class="planning__table" id="saturday">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cours</th>
+                                    <th>Âge</th>
+                                    <th>Niveau</th>
+                                    <th>Salle</th>
+                                    <th>Horaires</th>
+
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td class="classique"><a href="#L-Dubois">Classique </a></td>
+                                    <td>4/5 ans</td>
+                                    <td>Éveil</td>
+                                    <td>Haut</td>
+                                    <td>9h15-10h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="classique"><a href="#L-Dubois">Classique </a></td>
+                                    <td>6/7 ans</td>
+                                    <td>Initation</td>
+                                    <td>Haut</td>
+                                    <td>10h15-11h15</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="modern"><a href="#C-Moreau">Modern'Jazz </a></td>
+                                    <td>7/9 ans</td>
+                                    <td>Tous niveaux</td>
+                                    <td>Haut</td>
+                                    <td>11h30-12h30</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="modern"><a href="#C-Moreau">Modern'Jazz </a></td>
+                                    <td>10/13 ans</td>
+                                    <td>Tous niveaux</td>
+                                    <td>Haut</td>
+                                    <td>12h30-13h30</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td class="modern"><a href="#C-Moreau">Modern'Jazz </a></td>
+                                    <td>Ados</td>
+                                    <td>Tous niveaux</td>
+                                    <td>Haut</td>
+                                    <td>13h30-14h30</td>
+
+                                </tr>
+
+
+
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </section>
+
+            </article>
+
+            <article id="Tarifs">
+                <h2>Tarifs</h2>
+
+            <section class="tarifs__tab">  
+                <table>
+                    <thead>
+                        <tr>
+                        <th>Durée</th>
+                        <th>1ère Activité</th>
+                        <th>2ème Activité</th>
+                        <th>3ème Activité et + </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1h</td>
+                            <td>235€</td>
+                            <td>195€</td>
+                            <td>175€</td>
+                        </tr>
+
+                            <tr>
+                            <td>1h15</td>
+                            <td>257€</td>
+                            <td>217€</td>
+                            <td>197€</td>
+                        </tr>
+
+                            <tr>
+                            <td>1h30</td>
+                            <td>279€</td>
+                            <td>239€</td>
+                            <td>219€</td>
+                        </tr>
+                    </tbody>
+                </table>
+              
+            </section> 
+
+
+
+            </article>
+
+
+
+            <article>
+
+                <section>
+                    <h2 id="Inscription">Inscription</h2>
+                    <h3 class="title_info-perso">Informations personnelle</h3>
+                    <form class="formulaire__info" id="formulaire">
+                       
+                        <div class="formulaire__info-sexe">
+                        <label> <span class="formulaire__info-perso">Sexe: </span> </label>
+                        <label>
+                        <input type="radio" name="sexe" value="femme"> Femme
+                        </label>
+                        <label>
+                        <input type="radio" name="sexe" value="homme"> Homme
+                        </label>
+                        </div>
+
+                        <div class="formulaire__info-complète">
+                         
+                        <label for="nom"><span class="formulaire__info-perso" >Nom: </span></label>
+                        <input type="text" name="nom" id="nom" required>
+                        <label for="prenom"><span class="formulaire__info-perso">Prénom: </span></label>
+                        <input type="text" name="prénom" id="prenom" required>
+                        <label for="date_de_naissance"><span class="formulaire__info-perso">Date de naissance:</span></label>
+                        <input type="date" name="naissance" id="date_de_naissance" required>
+                        <label for="adress"><span class="formulaire__info-perso">Adresse Postale</span></label>
+                        <input type="text" name="adresse" id="adress" required>
+                        <label for="mail"><span class="formulaire__info-perso">Adresse mail: </span></label>
+                        <input type="email" name="email" id="mail" required>
+                        <label for="numero_tel"><span class="formulaire__info-perso">Numero de téléphone: </span></label>
+                        <input type="tel" name="numero" id="numero_tel" required>
+
+                        </div>
+
+                        <div class="formulaire__info-inscription">
+                        <label>
+                        <input type="radio" name="choix" value="Inscription"> Inscription
+                        </label>
+                        <label>
+                        <input type="radio" name="choix" value="Réinscription"> Réinscription
+                        </label>
+                        </div>
+
+                        <h3 class="title_discipline">Disciplines</h3>
+
+                        <div class="formulaire__discipline">
+                            <label for="choice-dance">Selectionner votre/vos discipline(s) :</label>
+                            <select name="" id="choice-dance">
+                                <option value="Classique">Classique</option>
+                                <option value="Contemporain">Contemporain</option>
+                                <option value="Street-jazz">Street-Jazz</option>
+                                <option value="Hip-Hop">Hip-Hop</option>
+                                <option value="Breakdance">BreakDance</option>
+                                <option value="Lyrical">Lyrical</option>
+                                <option value="Modern'Jazz">Modern'Jazz</option>
+                                <option value="Barre au Sol">Barre au Sol</option>
+                            </select>
+                            <button class="push" type="button">Ajouter</button>
+                                <ul id="chosen-discipline"></ul>
+
+
+
+                        </div>
+
+
+                        <div class="btn"> 
+                        <button class="btn-final" type="submit">
+                            Envoyer
+                        </button>
+                         </div>
+
+                    </form>
+
+                    <div class="formulaire__confirmation">
+                        <p id="confirmation"></p>
+                    </div>
+
+                    
+                    
+                   
+                </section>
+
+
+
+
+
+
+
+            </article>    
+
+
+
+
+
+
+
+
+
+            <article id="Professeurs">
+                <h2>Notre Équipe Pédagogique</h2>
+
+                <div class="card">
+                    <div class="presentation">
+                        <h3 class="presentation__professeur" id="E-Martin">🩰 Emma Martin 🩰</h3>
+                         <h4 class="presentation__style">Professeure de Danse Classique</h4> 
+
+                        <p>Depuis son plus jeune âge, Emma évolue dans l'univers de la danse classique. Formée au sein
+                            de conservatoires reconnus,
+                            elle a développé une solide maîtrise technique ainsi qu'une profonde sensibilité artistique.
+                            Son parcours lui a permis de participer à de nombreux spectacles et projets chorégraphiques,
+                            enrichissant ainsi son expérience de la scène.
+                            Passionnée par la transmission de son savoir,
+                            Emma accompagne ses élèves avec exigence et bienveillance. Ses cours mettent l'accent sur la
+                            posture, la coordination,
+                            la musicalité et l'élégance du mouvement. Elle veille à créer un environnement où chaque
+                            danseur peut progresser à son rythme tout en développant
+                            confiance en soi et discipline.</p>
+                        <p>🎓 Formation : Conservatoire de danse classique</p>
+                        <p>🏆 Expérience : Plus de 10 ans d'enseignement</p>
+                        <p>❤️ Citation : « La grâce naît de la maîtrise et de la passion. »</p>
+
+                    </div>
+
+
+                    <div class="presentation">
+                        <h3 class="presentation__professeur" id="L-Dubois">🌸 Léa Dubois 🌸</h3>
+                            <h4 class="presentation__style">Professeure de Lyrical</h4> 
+
+                        <p>Léa est une artiste passionnée qui a toujours considéré la danse comme un moyen privilégié
+                            d'expression des émotions.
+                            Après une formation en danse classique et contemporaine, elle s'est naturellement orientée
+                            vers le lyrical, discipline qui lui permet de mêler technique,
+                            fluidité et interprétation.
+                            À travers ses cours, elle encourage les élèves à raconter une histoire par le mouvement et à
+                            développer leur propre sensibilité artistique.
+                            Son enseignement met l'accent sur la connexion entre la musique et les émotions afin que
+                            chaque danseur puisse exprimer pleinement sa personnalité.</p>
+                        <p>🎓 Formation : Danse classique et contemporaine</p>
+                        <p>🏆 Expérience : Chorégraphe et interprète sur différents projets artistiques</p>
+                        <p>❤️ Citation : « Chaque mouvement raconte une émotion. »</p>
+
+                    </div>
+
+                    <div class="presentation">
+                        <h3 class="presentation__professeur" id="S-Benali">✨ Sarah Benali ✨</h3>
+                            <h4 class="presentation__style">Professeure de Street Jazz</h4>
+
+                        <p>Sarah découvre très tôt l'univers des danses modernes et se passionne rapidement pour le
+                            street jazz.
+                            Son parcours l'a amenée à participer à de nombreux spectacles, concours et événements
+                            artistiques où elle a pu développer son style unique,
+                            mêlant énergie, précision et créativité.
+                            Dans ses cours, elle transmet sa passion à travers des chorégraphies dynamiques et
+                            actuelles.
+                            Son objectif est de permettre à chaque élève de prendre confiance en lui tout en développant
+                            sa technique, sa musicalité et sa présence scénique.
+                            Elle accorde une grande importance à l'esprit de groupe et au plaisir de danser.</p>
+                        <p>🎓 Formation : Danse moderne et street jazz</p>
+                        <p>🏆 Expérience : Spectacles et projets chorégraphiques professionnels</p>
+                        <p>❤️ Citation : « Danser, c'est révéler son énergie au monde. »</p>
+
+                    </div>
+
+                    <div class="presentation">
+                        <h3 class="presentation__professeur" id="C-Laurent">🌿 Camille Laurent 🌿</h3> 
+                        <h4 class="presentation__style">Professeure de Danse Contemporaine</h4>
+
+                        <p>Camille est fascinée par les possibilités infinies du mouvement et par la liberté
+                            d'expression qu'offre la danse contemporaine.
+                            Formée auprès de différents chorégraphes et compagnies, elle a développé une approche
+                            artistique riche et ouverte à l'exploration.
+                            Ses cours invitent les élèves à découvrir leur propre langage corporel tout en développant
+                            leurs capacités techniques.
+                            À travers le travail de l'espace, du souffle et de l'interprétation, elle accompagne chacun
+                            dans sa progression artistique et personnelle.</p>
+                        <p>🎓 Formation : Danse contemporaine et création chorégraphique</p>
+                        <p>🏆 Expérience : Participation à plusieurs créations scéniques</p>
+                        <p>❤️ Citation : « Le corps possède son propre langage, il suffit de l'écouter. »</p>
+
+                    </div>
+
+                    <div class="presentation">
+                        <h3 class="presentation__professeur" id="J-Williams">🎤 Jordan Williams 🎤</h3>
+                        <h4 class="presentation__style">Professeur de Hip-Hop</h4> 
+
+                        <p>Passionné par la culture urbaine depuis l'adolescence, Jordan a construit son parcours autour
+                            du hip-hop et des différentes disciplines qui composent cet univers.
+                            Il a enrichi son expérience grâce à de nombreux stages, battles et collaborations
+                            artistiques.
+                            Pédagogue enthousiaste et motivant, il propose des cours accessibles à tous les niveaux.
+                            Son enseignement permet aux élèves d'acquérir les bases techniques du hip-hop tout en
+                            développant leur créativité, leur musicalité et leur confiance.
+                            Son énergie communicative fait de chaque cours un moment de partage et de dépassement de
+                            soi.</p>
+                        <p>🎓 Formation : Danse urbaine et hip-hop</p>
+                        <p>🏆 Expérience : Battles, spectacles et événements urbains</p>
+                        <p>❤️ Citation : « Le hip-hop, c'est bien plus qu'une danse, c'est une manière de s'exprimer. »
+                        </p>
+
+                    </div>
+
+                    <div class="presentation">
+
+                        <h3 class="presentation__professeur" id="C-Moreau">💫 Clara Moreau 💫</h3>
+                         <h4 class="presentation__style"> Professeure de Modern Jazz</h4> 
+
+                        <p>Clara est une danseuse passionnée qui aime transmettre toute l'énergie et la créativité du
+                            modern jazz.
+                            Après plusieurs années de formation en danse jazz et en expression scénique, elle a fait de
+                            l'enseignement une véritable vocation.
+                            Ses cours mêlent technique, rythme et interprétation afin de permettre à chacun de
+                            progresser tout en prenant du plaisir à danser.
+                            Bienveillante et dynamique, elle accompagne ses élèves avec exigence et bonne humeur, quel
+                            que soit leur niveau.</p>
+                        <p>🎓 Formation : Danse jazz, expression scénique et pédagogie de la danse</p>
+                        <p>🏆 Expérience : Chorégraphe et intervenante lors de stages et spectacles de danse</p>
+                        <p>❤️ Citation : « Danser, c'est laisser parler son énergie avec élégance. »</p>
+                    </div>
+
+
+
+                </div>
+
+
+            </article>
+
+            <article id="Contact">
+                 <h2>Contact</h2>
+
+            </article>
+        </section>
+    </main>
+    <footer></footer>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
